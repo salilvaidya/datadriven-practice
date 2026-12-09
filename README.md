@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/busy_heath_2963), committe
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Word Flipper](./practice/python/the-word-flipper) | Python | Easy | 2026-12-09 |
 | [The First Encounter](./practice/python/the-first-encounter) | Python | Easy | 2026-12-09 |
 
 <!-- datadriven:index:end -->
