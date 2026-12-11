@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/busy_heath_2963), committe
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Top Repos by Commit Volume](./practice/sql/top-repos-by-commit-volume) | SQL | Easy | 2026-12-11 |
 | [Department Spend Difference](./practice/sql/department-spend-difference) | SQL | Easy | 2026-12-11 |
 | [Service Component Classification](./practice/sql/service-component-classification) | SQL | Easy | 2026-12-09 |
 | [The Word Flipper](./practice/python/the-word-flipper) | Python | Easy | 2026-12-09 |
