@@ -10,7 +10,7 @@ Scored work from [DataDriven](https://datadriven.io/u/busy_heath_2963), committe
 |---|---|---|---|
 | [Daily Error Count Change](./practice/sql/daily-error-count-change) | SQL | Medium | 2026-12-17 |
 | [Suspected Bot Sessions](./practice/sql/suspected-bot-sessions) | SQL | Medium | 2026-12-17 |
-| [Customer Full Name Concat](./practice/sql/customer-full-name-concat) | SQL | Medium | 2026-12-11 |
+| [First Name Basis](./practice/sql/first-name-basis) | SQL | Medium | 2026-12-11 |
 | [Yearly Output](./practice/sql/yearly-output) | SQL | Easy | 2026-12-11 |
 | [Most Recent Token Usage](./practice/sql/most-recent-token-usage) | SQL | Easy | 2026-12-11 |
 | [Top Repos by Commit Volume](./practice/sql/top-repos-by-commit-volume) | SQL | Medium | 2026-12-11 |
