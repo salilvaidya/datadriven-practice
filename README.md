@@ -14,7 +14,7 @@ Scored work from [DataDriven](https://datadriven.io/u/busy_heath_2963), committe
 | [Yearly Output](./practice/sql/yearly-output) | SQL | Easy | 2026-12-11 |
 | [Most Recent Token Usage](./practice/sql/most-recent-token-usage) | SQL | Easy | 2026-12-11 |
 | [Top Repos by Commit Volume](./practice/sql/top-repos-by-commit-volume) | SQL | Medium | 2026-12-11 |
-| [Department Spend Difference](./practice/sql/department-spend-difference) | SQL | Easy | 2026-12-11 |
+| [The Learning Years](./practice/sql/the-learning-years) | SQL | Easy | 2026-12-11 |
 | [Too Many Heartbeats](./practice/sql/too-many-heartbeats) | SQL | Easy | 2026-12-09 |
 | [The Last Word](./practice/python/the-last-word) | Python | Easy | 2026-12-09 |
 | [The First Encounter](./practice/python/the-first-encounter) | Python | Easy | 2026-12-09 |
