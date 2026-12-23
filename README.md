@@ -12,7 +12,7 @@ Scored work from [DataDriven](https://datadriven.io/u/busy_heath_2963), committe
 | [Gone in Seconds](./practice/sql/gone-in-seconds) | SQL | Medium | 2026-12-17 |
 | [First Name Basis](./practice/sql/first-name-basis) | SQL | Medium | 2026-12-11 |
 | [Yearly Output](./practice/sql/yearly-output) | SQL | Easy | 2026-12-11 |
-| [Most Recent Token Usage](./practice/sql/most-recent-token-usage) | SQL | Easy | 2026-12-11 |
+| [Last Key Standing](./practice/sql/last-key-standing) | SQL | Easy | 2026-12-11 |
 | [Top Repos by Commit Volume](./practice/sql/top-repos-by-commit-volume) | SQL | Medium | 2026-12-11 |
 | [The Learning Years](./practice/sql/the-learning-years) | SQL | Easy | 2026-12-11 |
 | [Too Many Heartbeats](./practice/sql/too-many-heartbeats) | SQL | Easy | 2026-12-09 |
