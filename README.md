@@ -9,7 +9,7 @@ Scored work from [DataDriven](https://datadriven.io/u/busy_heath_2963), committe
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
 | [Fresh Trouble](./practice/sql/fresh-trouble) | SQL | Medium | 2026-12-17 |
-| [Suspected Bot Sessions](./practice/sql/suspected-bot-sessions) | SQL | Medium | 2026-12-17 |
+| [Gone in Seconds](./practice/sql/gone-in-seconds) | SQL | Medium | 2026-12-17 |
 | [First Name Basis](./practice/sql/first-name-basis) | SQL | Medium | 2026-12-11 |
 | [Yearly Output](./practice/sql/yearly-output) | SQL | Easy | 2026-12-11 |
 | [Most Recent Token Usage](./practice/sql/most-recent-token-usage) | SQL | Easy | 2026-12-11 |
